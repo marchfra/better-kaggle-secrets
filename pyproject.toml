@@ -1,0 +1,14 @@
+[project]
+name = "better-kaggle-secrets"
+version = "0.1.0"
+description = "Add default value to kaggle_secrets.UserSecretsClient().get_secret() in case the supplied key doesn't exist"
+readme = "README.md"
+authors = [
+    { name = "Francesco Marchisotti", email = "francesco.marchisotti@gmail.com" },
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
